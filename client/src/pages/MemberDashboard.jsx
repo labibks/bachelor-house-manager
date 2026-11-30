@@ -88,11 +88,11 @@ const MemberDashboard = () => {
 
         const requests = [
           fetch(
-            `http://localhost:5000/api/member/payment-summary?month=${selectedMonth}`,
+            `https://bachelor-house-manager.onrender.com/api/member/payment-summary?month=${selectedMonth}`,
             { headers }
           ),
           fetch(
-            `http://localhost:5000/api/member/shared-summary?month=${selectedMonth}`,
+            `https://bachelor-house-manager.onrender.com/api/member/shared-summary?month=${selectedMonth}`,
             { headers }
           ),
         ];
@@ -100,7 +100,7 @@ const MemberDashboard = () => {
         // Profile is only needed when the dashboard first loads.
         if (!profile) {
           requests.push(
-            fetch("http://localhost:5000/api/member/profile", {
+            fetch("https://bachelor-house-manager.onrender.com/api/member/profile", {
               headers,
             })
           );

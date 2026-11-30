@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 
-const API_URL = "http://localhost:5000/api/admin/settings";
+const API_URL = "https://bachelor-house-manager.onrender.com/api/admin/settings";
 
 const defaultSettings = {
   houseInfo: {

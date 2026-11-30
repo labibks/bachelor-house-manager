@@ -21,7 +21,7 @@ const Members = () => {
         }
 
         const response = await fetch(
-          "http://localhost:5000/api/admin/members",
+          "https://bachelor-house-manager.onrender.com/api/admin/members",
           {
             headers: {
               Authorization: `Bearer ${token}`,

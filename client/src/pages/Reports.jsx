@@ -31,7 +31,7 @@ const Reports = () => {
       }
 
       const response = await fetch(
-        `http://localhost:5000/api/member/shared-summary?month=${selectedMonth}`,
+        `https://bachelor-house-manager.onrender.com/api/member/shared-summary?month=${selectedMonth}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,

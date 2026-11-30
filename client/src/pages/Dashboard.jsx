@@ -80,7 +80,7 @@ const Dashboard = () => {
 
         const [dashboardResponse, expenseResponse] = await Promise.all([
           fetch(
-            `http://localhost:5000/api/admin/dashboard?month=${selectedMonth}`,
+            `https://bachelor-house-manager.onrender.com/api/admin/dashboard?month=${selectedMonth}`,
             {
               headers,
               signal: controller.signal,
@@ -88,7 +88,7 @@ const Dashboard = () => {
           ),
 
           fetch(
-            `http://localhost:5000/api/admin/expenses?month=${selectedMonth}`,
+            `https://bachelor-house-manager.onrender.com/api/admin/expenses?month=${selectedMonth}`,
             {
               headers,
               signal: controller.signal,

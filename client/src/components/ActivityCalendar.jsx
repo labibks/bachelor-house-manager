@@ -121,7 +121,7 @@ const ActivityCalendar = ({ selectedMonth, onMonthChange }) => {
         const [paymentResponse, expenseResponse] =
           await Promise.all([
             fetch(
-              `http://localhost:5000/api/admin/payments?month=${selectedMonth}`,
+              `https://bachelor-house-manager.onrender.com/api/admin/payments?month=${selectedMonth}`,
               {
                 headers,
                 signal: controller.signal,
@@ -129,7 +129,7 @@ const ActivityCalendar = ({ selectedMonth, onMonthChange }) => {
             ),
 
             fetch(
-              `http://localhost:5000/api/admin/expenses?month=${selectedMonth}`,
+              `https://bachelor-house-manager.onrender.com/api/admin/expenses?month=${selectedMonth}`,
               {
                 headers,
                 signal: controller.signal,

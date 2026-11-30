@@ -1,7 +1,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://bachelor-house-manager.onrender.com";
 const MONTH_STORAGE_KEY = "expensesSelectedMonth";
 
 const initialCategories = [

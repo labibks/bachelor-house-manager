@@ -20,7 +20,7 @@ const RegistrationRequests = () => {
       setError("");
 
       const response = await fetch(
-        "http://localhost:5000/api/admin/registration-requests",
+        "https://bachelor-house-manager.onrender.com/api/admin/registration-requests",
         {
           headers: {
             Authorization: `Bearer ${getToken()}`,
@@ -67,7 +67,7 @@ const RegistrationRequests = () => {
       setSuccess("");
 
       const response = await fetch(
-        `http://localhost:5000/api/admin/registration-requests/${id}/approve`,
+        `https://bachelor-house-manager.onrender.com/api/admin/registration-requests/${id}/approve`,
         {
           method: "PATCH",
           headers: {
